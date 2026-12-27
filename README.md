@@ -12,7 +12,6 @@
 
 - 🎓 B.Tech in **Computer Science and Design** at **Madhav Institute of Technology and Science, Gwalior** (2025–2029)
 - 💻 Full-stack developer, currently focusing on **Python**
-- 🔭 Building **[DevIntel](https://github.com/anaydev29/DevIntel)**, a tech trend analysis platform
 - 🌱 Interested in **Web3/blockchain** and **AI-integrated apps**
 - 🌍 Open to remote and freelance work
 - 🔗 Portfolio: **[anay.devintel.in](https://anay.devintel.in)**
@@ -46,12 +45,12 @@ A platform for analysing technology trends.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anaydev29&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=anaydev29&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=anaydev29&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaydev29&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anaydev29&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ## 📫 Connect with Me
