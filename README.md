@@ -16,6 +16,10 @@
 - 🌍 Open to remote and freelance work
 - 🔗 Portfolio: **[anay.devintel.in](https://anay.devintel.in)**
 
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Developer coding at a desk" />
+</p>
+
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <h3 align="center">Languages</h3>
