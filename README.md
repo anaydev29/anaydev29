@@ -20,19 +20,41 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,solidity" alt="Python, JavaScript, TypeScript, C, C++, Java, Solidity" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java" alt="Python, JavaScript, TypeScript, C, C++, Java" />
+
+<img src="https://img.shields.io/badge/Java%20for%20DSA-5B7553?style=flat-square" alt="Java for DSA" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,threejs" alt="HTML, CSS, Tailwind CSS, React, Next.js, Three.js" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,vue,nextjs,threejs" alt="HTML5, CSS3, Tailwind CSS, React, Vue.js, Next.js, Three.js" />
+
+<img src="https://img.shields.io/badge/Framer%20Motion-5B7553?style=flat-square" alt="Framer Motion" /> <img src="https://img.shields.io/badge/SVG%20Animations-5B7553?style=flat-square" alt="SVG Animations" /> <img src="https://img.shields.io/badge/PWA-5B7553?style=flat-square" alt="PWA" />
 
 **Backend and databases**
 
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,mongodb,firebase,supabase" alt="FastAPI, Node.js, Express, PostgreSQL, MySQL, MongoDB, Firebase, Supabase" />
 
-**Cloud and tools**
+<img src="https://img.shields.io/badge/REST%20APIs-5B7553?style=flat-square" alt="REST APIs" />
+
+**Blockchain / Web3**
+
+<img src="https://skillicons.dev/icons?i=solidity" alt="Solidity" />
+
+<img src="https://img.shields.io/badge/Hardhat-5B7553?style=flat-square" alt="Hardhat" /> <img src="https://img.shields.io/badge/Ethers.js-5B7553?style=flat-square" alt="Ethers.js" /> <img src="https://img.shields.io/badge/MetaMask-5B7553?style=flat-square" alt="MetaMask" /> <img src="https://img.shields.io/badge/IPFS%20%2F%20Pinata-5B7553?style=flat-square" alt="IPFS / Pinata" />
+
+**Mobile**
+
+<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+
+<img src="https://img.shields.io/badge/React%20Native-5B7553?style=flat-square" alt="React Native" />
+
+**AI, cloud and tools**
 
 <img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,vscode" alt="Docker, AWS, Vercel, Git, GitHub, VS Code" />
+
+<img src="https://img.shields.io/badge/Google%20Gemini%20API-5B7553?style=flat-square" alt="Google Gemini API" />
+
+**Beyond the code:** problem-solving, communication, research and analysis
 
 ## 🚀 Featured Project
 
