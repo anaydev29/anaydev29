@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Design+Student;Python+%26+Full-Stack+Developer;Exploring+Web3+%26+AI" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Design+Student;Python+%26+Full-Stack+Developer;Building+DevIntel;Exploring+Web3+%26+AI" alt="Typing intro" />
 </p>
 
 ## 💫 About Me
@@ -18,17 +18,21 @@
 
 ## 🛠️ Tech Stack
 
-**Backend and databases**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,nodejs,express,mongodb" alt="Python, FastAPI, PostgreSQL, Node.js, Express, MongoDB" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,solidity" alt="Python, JavaScript, TypeScript, C, C++, Java, Solidity" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,react" alt="JavaScript, React" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,threejs" alt="HTML, CSS, Tailwind CSS, React, Next.js, Three.js" />
 
-**Tools**
+**Backend and databases**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,mongodb,firebase,supabase" alt="FastAPI, Node.js, Express, PostgreSQL, MySQL, MongoDB, Firebase, Supabase" />
+
+**Cloud and tools**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,vscode" alt="Docker, AWS, Vercel, Git, GitHub, VS Code" />
 
 ## 🚀 Featured Project
 
