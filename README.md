@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Design+Student;Python+%26+Full-Stack+Developer;Building+DevIntel;Exploring+Web3+%26+AI" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Design+Student;Python+%26+Full-Stack+Developer;Exploring+Web3+%26+AI" alt="Typing intro" />
 </p>
 
 ## 💫 About Me
